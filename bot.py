@@ -2,14 +2,15 @@
 import logging
 import threading
 import time
+import os
 from telegram import Update, InlineKeyboardButton, InlineKeyboardMarkup
 from telegram.ext import Updater, CommandHandler, CallbackQueryHandler, MessageHandler, Filters, CallbackContext
 
 logging.basicConfig(level=logging.INFO)
 
-# 🛠️ تنظیمات
-TOKEN = "8368722205:AAEQNu07E05Qq0piP8owuC3BYHLLmHkX82I"   # توکن ربات
-CHANNEL_ID = "@game_pskadeh"  # آیدی کانال شما
+# 🛠️ تنظیمات (خواندن از Environment Variables در Railway)
+TOKEN = os.getenv("BOT_TOKEN")
+CHANNEL_ID = os.getenv("CHANNEL_ID")
 
 # 📂 دیتای پست‌ها
 posts = {}
