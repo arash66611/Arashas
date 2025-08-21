@@ -8,7 +8,7 @@ from telegram.ext import Updater, CommandHandler, CallbackQueryHandler, MessageH
 
 logging.basicConfig(level=logging.INFO)
 
-# 🛠️ تنظیمات (خواندن از Environment Variables در Railway)
+# 🛠️ تنظیمات (خواندن از Environment Variables در Heroku)
 TOKEN = os.getenv("BOT_TOKEN")
 CHANNEL_ID = os.getenv("CHANNEL_ID")
 
